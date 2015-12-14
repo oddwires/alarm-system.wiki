@@ -6,8 +6,8 @@ Welcome to the alarm-system wiki!
 ### 1.4 [Fail2Ban] (https://github.com/oddwires/alarm-system/wiki/1.4-Fail2Ban)
 ### 1.5 [Connector Details] (https://github.com/oddwires/alarm-system/wiki/1.5-Connector-details)
 ---
-### 2.0 [HomeKit] (https://github.com/oddwires/alarm-system/wiki/2.0-HomeKit)
-#    2.1 [HomeKit - pairing] (https://github.com/oddwires/alarm-system/wiki/2.1-HomeKit-pairing)
+## 2.0 [HomeKit] (https://github.com/oddwires/alarm-system/wiki/2.0-HomeKit)
+###   2.1 [HomeKit - pairing] (https://github.com/oddwires/alarm-system/wiki/2.1-HomeKit-pairing)
 ---
 ### 3.0 [Version history] (https://github.com/oddwires/alarm-system/wiki/2.0-Version-History)
 
