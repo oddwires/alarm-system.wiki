@@ -7,7 +7,7 @@ Welcome to the alarm-system wiki!
 ### 1.5 [Connector Details] (https://github.com/oddwires/alarm-system/wiki/1.5-Connector-details)
 ---
 ### 2.0 [HomeKit] (https://github.com/oddwires/alarm-system/wiki/2.0-HomeKit)
-##### 2.1 [HomeKit - pairing] (https://github.com/oddwires/alarm-system/wiki/2.1-HomeKit-pairing)
+##### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.1 [HomeKit - pairing] (https://github.com/oddwires/alarm-system/wiki/2.1-HomeKit-pairing)
 ##### 2.2 [HomeKit - Exporting accessories] (https://github.com/oddwires/alarm-system/wiki/2.2-Exporting-accessories)
 ##### 2.3 [HomeKit - Comms failure] (https://github.com/oddwires/alarm-system/wiki/2.3-HomeKit-comms-failure)
 ---
