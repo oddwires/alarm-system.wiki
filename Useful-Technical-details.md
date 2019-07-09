@@ -15,3 +15,9 @@ On the Raspberry Pi...
      Add <IP address of the Raspberry Pi>:<Port 9229> e.g. 192.168.1.100:9229
 
 After a few seconds, the Raspberry Pi node session should appear under 'Remote Target'
+
+# Running the alarm service as a console app...
+tbd
+
+# Running the HomeBridge service as a console app...
+tbd
