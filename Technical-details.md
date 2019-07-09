@@ -13,3 +13,4 @@ On the Raspberry Pi...
      Browse to chrome://inspect/
      Click on 'open dedicated dev tools for node'
      Add <IP address of the Raspberry Pi><Port 9229> e.g. 192.168.1.100:9229
+     After a few seconds, the Raspberry Pi node session should appear under 'Remote Sessions'
