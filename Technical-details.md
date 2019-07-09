@@ -10,8 +10,4 @@ On the Raspberry Pi...
 
 ### On the remote ( Chrome ) device...
      Open chrome session<br>
-     Browse to [chrome://inspect/]('chrome://inspect/')
-
-<a href="chrome://inspect/" target="_blank">chrome://inspect/</a>
-
-[chrome://inspect/](chrome://inspect/#devices "chrome://inspect")
+     Browse to chrome://inspect/
