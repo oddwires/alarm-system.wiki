@@ -14,4 +14,4 @@ On the Raspberry Pi...
 
 <a href="chrome://inspect/" target="_blank">chrome://inspect/</a>
 
-[chrome://inspect/](https://chrome://inspect "chrome:inspect")
+[chrome://inspect/](chrome://inspect/#devices "chrome:inspect")
