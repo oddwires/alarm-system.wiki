@@ -12,6 +12,6 @@ On the Raspberry Pi...
      Open chrome session<br>
      Browse to chrome://inspect/
      Click on 'open dedicated dev tools for node'
-     Add <IP address of the Raspberry Pi><Port 9229> e.g. 192.168.1.100:9229
+     Add <IP address of the Raspberry Pi>:<Port 9229> e.g. 192.168.1.100:9229
 
 After a few seconds, the Raspberry Pi node session should appear under 'Remote Target'
