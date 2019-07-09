@@ -21,3 +21,6 @@ tbd
 
 # Running the HomeBridge service as a console app...
 tbd
+
+# Partitioning the SD card...
+tbd
