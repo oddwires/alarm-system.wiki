@@ -23,4 +23,36 @@ tbd
 tbd
 
 # Partitioning the SD card...
-tbd
+Copy new image on SD card.
+Boot on Raspberry Pi - image now fills entire disk
+Shutdown Raspberry Pi
+
+On laptop...
+Map SD card to VM Debian device ( Use Gnome Desktop, Power off, configure SD card as IDE disk )
+Start Debian VM
+Run GPARTED
+Select SD card
+Resize (shrink) partition to 4096 MB
+Check partition ( required to set START and END points correctly )
+
+Create new Extended partition
+Create new Logical partition - ext4
+
+Move back to Rasp Pi
+
+sudo mkdir -p /mnt/media
+sudo mount -o defaults /dev/mmcblk0p5 /mnt/media ( temp mount )
+
+Permanent mount...
+sudo blkid - then record the PARTUUID info
+
+sudo nano /etc/fstab
+
+PARTUUID=a92c34c6-05 /mnt/media ext4 defaults 0 2
+
+Reboot
+df -h ( Check if disk available )
+
+Edit /etc/samba/smb.conf to create new data share
+
+
