@@ -75,14 +75,22 @@ Reboot
 df -h ( Check if disk available )
 
 Edit /etc/samba/smb.conf to create new data share...
+
 add a section similar to...
 
+
 [media]
+
 comment = Data directory
+
 path = /mnt/media
+
 browseable = yes
+
 guest ok = no
+
 read only = no
+
 valid users = pi, root
 
 
