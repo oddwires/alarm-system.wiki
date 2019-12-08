@@ -24,35 +24,55 @@ tbd
 
 # Partitioning the SD card...
 Copy new image on SD card.
+Move SD card to Raspberry Pi
 Boot on Raspberry Pi - image now fills entire disk
 Shutdown Raspberry Pi
 
-On laptop...
-Map SD card to VM Debian device ( Use Gnome Desktop, Power off, configure SD card as IDE disk )
-Start Debian VM
-Run GPARTED
-Select SD card
+Move SD card back to Windows device...
+Use Computer management | Disk management to find the Disk number
+Open VMware player
+Select Debian device
+Select Edit virtual machine settings
+Add...
+hard disk (next)
+Select IDE (next)
+Select Use a physical disk (for advanced users)
+From the dropdown, select the disk number (next)
+Click Finish
+Click OK
+
+Start the Virtual machine
+Run GPARTED (requires Root credentials)
+Change device to /dev/sdb
 Resize (shrink) partition to 4096 MB
-Check partition ( required to set START and END points correctly )
+From the menu bar, select Edit | Apply all operations
+
+Right click and check partition (this is required to set START and END points correctly)
+From the menu bar, select Edit | Apply all operations
 
 Create new Extended partition
+From the menu bar, select Edit | Apply all operations
+
 Create new Logical partition - ext4
+From the menu bar, select Edit | Apply all operations
 
-Move back to Rasp Pi
+Close GPARTED and Shut down Virtual machine
 
+Move SD card back to Rasp Pi
+
+From a terminal session run 'blkid' to find ID for new partition (usually /dev/mncblk0p5)
 sudo mkdir -p /mnt/media
 sudo mount -o defaults /dev/mmcblk0p5 /mnt/media ( temp mount )
 
 Permanent mount...
-sudo blkid - then record the PARTUUID info
+blkid - then record the PARTUUID info
 
 sudo nano /etc/fstab
 
-PARTUUID=a92c34c6-05 /mnt/media ext4 defaults 0 2
+PARTUUID=6c586e13-05 /mnt/media ext4 defaults 0 2
 
 Reboot
 df -h ( Check if disk available )
 
 Edit /etc/samba/smb.conf to create new data share
-
 
