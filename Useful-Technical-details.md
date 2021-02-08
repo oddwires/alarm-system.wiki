@@ -39,7 +39,7 @@ NB. The HomeBridge service is written in TypeScript. As such, it needs to compil
 ### Run the service as a script...
      sudo ts-node --files src/BridgedCore.ts
 HomeBridge common errors:
-1. The script hangs for up to 2 minutes before providing any text output. This is expected behaviour caused by the TypeScript code compiling before running.
+1. **The script hangs for up to 2 minutes before providing any text output** - This is expected behaviour caused by the TypeScript code compiling before running.
 2. **Error: listen EADDRINUSE: address already in use** - This is caused by a second instance of the service still running in the background. Use sudo killall node to stop the second instance, then re-run service as a script.
 
 # Partitioning the SD card...
