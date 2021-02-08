@@ -25,10 +25,8 @@ From the Raspberry Pi...
      sudo /var/www/Scripts/alarm.sh
 
 To restart the alarm as a background service, terminate the BASH shell script and restart the service...<br>
-     sudo service homebridge stop
-     sudo killall nodejs
-     press Ctrl+C<br>
-     sudo service alarm start`
+     cd /Downloads/HAP-NodeJS
+     sudo node --inspect=0.0.0.0:9229 BridgedCore.js
 
 # Running the HomeBridge service as a console app...
 This views the text output of the HomeBridge service, and is useful when debugging issues with the HomeKit accessories, or with the HomeBridge service failing to start.<br>
