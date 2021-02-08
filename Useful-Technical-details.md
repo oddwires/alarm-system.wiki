@@ -25,7 +25,7 @@ From the Raspberry Pi...
      sudo /var/www/Scripts/alarm.sh
 
 To restart the alarm as a background service, terminate the BASH shell script and restart the service...<br>
-     `press Ctrl+C
+     `press Ctrl+C<br>
       sudo service alarm start`
 
 # Running the HomeBridge service as a console app...
