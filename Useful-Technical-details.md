@@ -33,12 +33,14 @@ This views the text output of the HomeBridge service, and is useful when debuggi
 NB. The HomeBridge service is written in TypeScript. As such, it needs to compile before the code runs. The compilation creates a pause of approximately 2 minutes each time the HomeBridge service is started.
 ### Kill the existing HomeBridge session, and ensure the node process terminates...
      sudo service homebridge stop
-     sudo killall nodeJS
+     sudo killall node
 ### Move to the code directory...
      cd ~/Downloads/HAP-NodeJS
 ### Run the service as a script...
      sudo ts-node --files src/BridgedCore.ts
-Note: The service will appear to hang for approximately 2 minutes before providing any output.<br>This is normal behaviour caused by the TypeS cript file compiling before running.
+HomeBridge common errors:
+1. The script hangs for up to 2 minutes before providing any text output. This is expected behaviour caused by the TypeScript code compiling before running.
+2. **Error: listen EADDRINUSE: address already in use** - This is caused by a second instance of the service still running in the background. Use sudo killall node to stop the second instance, then re-run service as a script.
 
 # Partitioning the SD card...
 Copy new image on SD card.
