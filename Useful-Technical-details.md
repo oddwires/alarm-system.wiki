@@ -42,7 +42,7 @@ HomeBridge common errors:
 1. **The script reports 'HAP-NodeJS starting...' then hangs for up to 2 minutes before providing any text output** - This is expected behaviour caused by the TypeScript code compiling before running.
 2. **Error: listen EADDRINUSE: address already in use** - This is caused by a second instance of the service still running in the background. Use `sudo killall node` to stop the second instance, then re-run the service as a script.
 
-# Partitioning the SD card...
+# Creating a data partitioning on the SD card...
 Copy new image on SD card.
 Move SD card to Raspberry Pi
 Boot on Raspberry Pi - image now fills entire disk
